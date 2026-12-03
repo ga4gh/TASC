@@ -9,7 +9,7 @@
 **Raised by**: Mamana Mbiyavanga (TASC)  
 **Authors**: Mamana Mbiyavanga, Andy Yates, Sasha Siegel, Jinny Park  
 **Date**: 2026-02-01  
-**Status**: Draft  
+**Status**: Approved  
 **Keywords**: governance, document-standards, templates, numbering, placement, communication  
 **Work Streams Impacted**: All work streams  
 
