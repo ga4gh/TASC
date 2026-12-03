@@ -54,14 +54,15 @@ See [all ADRs](adr/README.md) for the full list and statuses.
 
 ### Recommendations
 
+- [GA4GH-REC-06 Role of TASC in PDAP](drafts/recommendations/GA4GH-REC-06%20Role%20of%20TASC%20in%20PDAP.md) (2026-11-24)
 - [GA4GH-REC-05 Citing GA4GH Documentation](recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md) (2026-07-07)
 - [GA4GH-REC-04 Technical Specification Development](recommendations/GA4GH-REC-04%20Technical%20Specification%20Development.md) (2025-07-18)
-- [GA4GH-REC-03 Product Owners](recommendations/GA4GH-REC-03%20Product%20Owners.md) (2025-07-18)
 
 See [all recommendations](recommendations/README.md) for the full list and statuses.
 
 ### Governance
 
+- [TASC-GOV-02 TASC_Document_Standards](governance/TASC-GOV-02%20TASC_Document_Standards.md) (2026-02-01)
 - [TASC-GOV-01 TASC_Governance_and_Leadership_Approved_240825](governance/TASC-GOV-01%20TASC_Governance_and_Leadership_Approved_240825.md) (2024-08-25)
 
 Governance documents are listed with the recommendations in [recommendations/README.md](recommendations/README.md).
