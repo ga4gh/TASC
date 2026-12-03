@@ -19,8 +19,9 @@ This repository is organized into the following directories:
 ├── /governance/ (TASC charters)
 ├── /recommendations/ (TASC outputs)
 ├── /drafts/ (work in progress)
-│   ├── /recommendations/ (draft recommendations & directives)
-│   └── /adr/ (draft ADRs)
+│   ├── /adr/
+│   ├── /governance/
+│   └── /recommendations/
 └── /registries/ (service types, namespaces, group acronyms, persistent URLs)
 ```
 
