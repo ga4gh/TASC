@@ -26,13 +26,13 @@
     {
       "id": "GA4GH-REC-03",
       "type": "recommendation",
-      "name": "GA4GH Product Owners: Integrating Software Product Management Principles into GA4GH Standards & Policies Development",
+      "name": "GA4GH Product Leads: Integrating Software Product Management Principles into GA4GH Standards & Policies Development",
       "date": "2025-07-18",
       "status": "Approved",
-      "description": "Defines the Product Owner role for GA4GH standards, including responsibilities, reporting lines, term limits and oversight.",
-      "path": "recommendations/GA4GH-REC-03 Product Owners.md",
-      "url": "https://github.com/ga4gh/TASC/blob/main/recommendations/GA4GH-REC-03%20Product%20Owners.md",
-      "short_name": "Product Owners"
+      "description": "Defines the Product Lead role for GA4GH standards, including responsibilities, reporting lines, term limits and oversight.",
+      "path": "recommendations/GA4GH-REC-03 Product Leads.md",
+      "url": "https://github.com/ga4gh/TASC/blob/main/recommendations/GA4GH-REC-03%20Product%20Leads.md",
+      "short_name": "Product Leads"
     },
     {
       "id": "GA4GH-REC-04",
