@@ -68,6 +68,17 @@
       "short_name": "Role of TASC in PDAP"
     },
     {
+      "id": "GA4GH-REC-07",
+      "type": "recommendation",
+      "name": "GA4GH 2026 TASC Interoperability",
+      "date": "2026-12-03",
+      "status": "Draft",
+      "description": "Defines interoperability for GA4GH technical products across syntactic, semantic and behavioral layers, sets out how TASC assesses interoperability risk in PDAP v3.0, and describes how existing products come into alignment.",
+      "path": "drafts/recommendations/GA4GH-REC-07 Interoperability Framework.md",
+      "url": "https://github.com/ga4gh/TASC/blob/main/drafts/recommendations/GA4GH-REC-07%20Interoperability%20Framework.md",
+      "short_name": "Interoperability Framework"
+    },
+    {
       "id": "TASC-GOV-01",
       "type": "governance",
       "name": "TASC Governance and Leadership Charter",
