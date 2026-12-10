@@ -91,7 +91,7 @@
     {
       "name": "GA4GH namespace prefix",
       "category": "registration",
-      "details": "Products minting `ga4gh:` identifiers register their type prefix with a name, documentation URI and, where applicable, a schema URI. Prefixes are uppercase, ideally 2 to 4 characters, name concrete types rather than parent classes, and map one-to-one to a schema type. Requests need the product owners' approval. Prefixes should not change between versions of a product.",
+      "details": "Products minting `ga4gh:` identifiers register their type prefix with a name, documentation URI and, where applicable, a schema URI. Prefixes are uppercase, ideally 2 to 4 characters, name concrete types rather than parent classes, and map one-to-one to a schema type. Requests need the Product Leads' approval. Prefixes should not change between versions of a product.",
       "applies": "Prepared alongside the approval documentation, and before identifiers are published",
       "registries": [
         "namespace-resolver"
