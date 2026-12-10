@@ -62,28 +62,39 @@ ENTRY = {
 @pytest.mark.parametrize(
     ("schema", "bad"),
     [
-        (ADR_SCHEMA, {"type": "adr", "id": "TASC-ADR-001", "status": "Accepted"}),
-        (ADR_SCHEMA, {"type": "adr", "id": "GA4GH-REC-01", "status": "Approved"}),
-        (ADR_SCHEMA, {"type": "recommendation", "id": "GA4GH-REC-01", "status": "Approved"}),
+        (ADR_SCHEMA, {"type": "adr", "id": "TASC-ADR-001", "status": "Approved"}),
+        (ADR_SCHEMA, {"type": "adr", "id": "GA4GH-REC-01", "status": "Accepted"}),
+        (ADR_SCHEMA, {"type": "recommendation", "id": "GA4GH-REC-01", "status": "Accepted"}),
         (
             ADR_SCHEMA,
             {
                 "type": "adr",
                 "id": "TASC-ADR-001",
-                "status": "Approved",
+                "status": "Accepted",
                 "short_name": "x",
                 "extra": "x",
             },
         ),
         (REC_SCHEMA, {"type": "recommendation", "id": "GA4GH-REC-01", "status": "Deprecated"}),
         (REC_SCHEMA, {"type": "governance", "id": "TASC-GOV-01", "status": "Proposed"}),
-        (REC_SCHEMA, {"type": "adr", "id": "TASC-ADR-001", "status": "Approved"}),
+        (REC_SCHEMA, {"type": "adr", "id": "TASC-ADR-001", "status": "Accepted"}),
     ],
 )
 def test_schemas_reject_inconsistent_entries(schema, bad):
     from jsonschema import Draft202012Validator
 
     assert not Draft202012Validator(schema).is_valid({"documents": [{**ENTRY, **bad}]})
+
+
+def test_recommendation_schema_allows_a_short_name_on_recommendations_and_governance():
+    from jsonschema import Draft202012Validator
+
+    validator = Draft202012Validator(REC_SCHEMA)
+    rec = {**ENTRY, "type": "recommendation", "id": "GA4GH-REC-01", "status": "Approved"}
+    gov = {**ENTRY, "type": "governance", "id": "TASC-GOV-01", "status": "Approved"}
+    assert validator.is_valid({"documents": [{**rec, "short_name": "x"}]})
+    assert validator.is_valid({"documents": [{**gov, "short_name": "x"}]})
+    assert validator.is_valid({"documents": [{**gov, "short_name": "x" * 200}]})
 
 
 @pytest.mark.parametrize(
@@ -128,7 +139,8 @@ def test_rec_03_uses_pdap_product_lead_terminology():
     assert "Product Lead" in entry["name"] + entry["description"]
     assert "owner" not in (entry["name"] + entry["description"]).lower()
     leftovers = [
-        line for line in doc.splitlines()
+        line
+        for line in doc.splitlines()
         if re.search(r"product owner|\bPO\b", line, re.I) and "previously" not in line.lower()
     ]
     assert not leftovers, leftovers

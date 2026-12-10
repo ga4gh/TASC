@@ -1,12 +1,12 @@
 # TASC-ADR-010: Adoption of the GA4GH Technical Product Requirements (PDAP Approval Set)
 
-**Date:** 2026-08-14 | **Status:** Approved  
+**Date:** 2026-08-14 | **Status:** Accepted  
 
 **Description:** Adopts four mandatory PDAP approval requirements for technical products: GitHub repository, website, Starter Kit and conformance suite.  
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** pdap, technical-product-requirements, governance, review  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 

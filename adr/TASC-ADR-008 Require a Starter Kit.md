@@ -1,12 +1,12 @@
 # TASC-ADR-008: Every GA4GH Technical Product Must Provide a Starter Kit
 
-**Date:** 2026-08-14 | **Status:** Approved  
+**Date:** 2026-08-14 | **Status:** Accepted  
 
 **Description:** Every GA4GH technical product must provide a Starter Kit giving users minimal scaffolding to build their own implementation.  
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** starter-kit, reference-implementation, scaffolding, pdap, technical-product-requirements  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 

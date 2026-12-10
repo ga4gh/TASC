@@ -1,12 +1,12 @@
 # TASC-ADR-009: Every GA4GH Technical Product Must Have a Conformance Suite
 
-**Date:** 2026-08-14 | **Status:** Approved  
+**Date:** 2026-08-14 | **Status:** Accepted  
 
 **Description:** Every GA4GH technical product must have a conformance suite of tests derived from its specification.  
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** conformance, testing, traceability, pdap, technical-product-requirements  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 

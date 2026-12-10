@@ -1,6 +1,6 @@
 # TASC-ADR-002: Separate Citation Identifiers from Machine-Readable Standard Identifiers
 
-**Date:** 2026-03-23 | **Status:** Approved
+**Date:** 2026-03-23 | **Status:** Accepted
 
 **Description:** DOIs are used for citing documents only; machine-readable standard identifiers are governed separately.  
 **Deciders:** TASC, Technical Team, Architecture Community  
@@ -76,7 +76,7 @@ GA4GH will use DOIs for documentary citation only. Future machine-readable ident
 
 ## References
 
-- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/Citing%20GA4GH%20Documentation.md)
+- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md)
 
 ---
 

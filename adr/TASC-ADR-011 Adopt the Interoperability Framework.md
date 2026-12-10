@@ -1,12 +1,12 @@
 # TASC-ADR-011: Adoption of the TASC Interoperability Framework
 
-**Date:** 2026-08-14 | **Status:** Approved  
+**Date:** 2026-08-14 | **Status:** Accepted  
 
 **Description:** Adopts the GA4GH 2026 TASC Interoperability framework as the basis for assessing interoperability across technical products.  
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** interoperability, pdap, risk-tiering, governance  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 

@@ -9,11 +9,12 @@ from tasc_index.readmes import (
     latest,
     render_adr_readme,
     render_recent_section,
+    render_recommendation_readme,
     splice_recent,
 )
 
 
-def adr(n, status="Approved", date="2026-01-01", path=None):
+def adr(n, status="Accepted", date="2026-01-01", path=None):
     return {
         "id": f"TASC-ADR-{n:03}",
         "type": "adr",
@@ -26,14 +27,50 @@ def adr(n, status="Approved", date="2026-01-01", path=None):
     }
 
 
+def rec(n, short_name="Short rec", doc_type="recommendation"):
+    prefix = "GA4GH-REC" if doc_type == "recommendation" else "TASC-GOV"
+    return {
+        "id": f"{prefix}-{n:02}",
+        "type": doc_type,
+        "name": f"Long recommendation title {n}",
+        "date": "2026-01-01",
+        "status": "Approved",
+        "description": "d",
+        "path": f"recommendations/{prefix}-{n:02} {short_name}.md",
+        "short_name": short_name,
+    }
+
+
+def test_recommendation_readme_links_the_id_and_short_name_for_governance_too():
+    text = render_recommendation_readme([rec(1), rec(1, "Charter", doc_type="governance")])
+    assert "[GA4GH-REC-01 Short rec](GA4GH-REC-01%20Short%20rec.md)" in text
+    assert "[TASC-GOV-01 Charter](TASC-GOV-01%20Charter.md)" in text
+
+
+def test_recent_recommendations_are_labelled_with_id_and_short_name():
+    assert "[GA4GH-REC-01 Short rec]" in render_recent_section([], [rec(1)])
+
+
+def test_recent_governance_documents_are_approved_ones_with_id_and_short_name():
+    docs = [rec(1, "Charter", doc_type="governance"), rec(2, "Draft one", doc_type="governance")]
+    docs[1]["status"] = "Draft"
+    section = render_recent_section([], docs)
+    assert "### Governance" in section
+    assert "[TASC-GOV-01 Charter]" in section
+    assert "TASC-GOV-02" not in section
+    # Governance documents are not listed under Recommendations.
+    assert section.index("### Governance") > section.index("### Recommendations")
+    assert "TASC-GOV-01" not in section.split("### Governance")[0]
+
+
 def test_latest_is_newest_first_and_limited():
     docs = [adr(1, date="2026-01-01"), adr(2, date="2026-03-01"), adr(4, date="2026-02-01"),
             adr(5, date="2026-03-01")]  # fmt: skip
     assert [d["id"] for d in latest(docs)] == ["TASC-ADR-005", "TASC-ADR-002", "TASC-ADR-004"]
 
 
-def test_recent_adrs_are_only_the_approved_ones():
-    docs = [adr(1, status="Approved"), adr(2, status="Proposed"), adr(3, status="Draft")]
+def test_recent_adrs_are_only_the_accepted_ones():
+    docs = [adr(1, status="Accepted"), adr(2, status="Proposed"), adr(3, status="Draft")]
     section = render_recent_section(docs, [])
     assert "TASC-ADR-001" in section
     assert "TASC-ADR-002" not in section

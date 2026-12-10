@@ -1,6 +1,6 @@
 # TASC-ADR-001: Use Crossref as the DOI Registration Authority for GA4GH
 
-**Date:** 2026-03-23 | **Status:** Approved
+**Date:** 2026-03-23 | **Status:** Accepted
 
 **Description:** GA4GH registers all of its DOIs through Crossref, using the GA4GH DOI prefix.  
 **Deciders:** TASC, GA4GH Technical Team, Chief Product Officer
@@ -76,5 +76,5 @@ None aware of
 
 ## References
 
-- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/Citing%20GA4GH%20Documentation.md)
+- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md)
 - \[CROSSREF_RECORDS\] \- [Crossref Supported Record Types](https://www.crossref.org/documentation/schema-library/markup-guide-record-types/)

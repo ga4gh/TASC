@@ -1,6 +1,6 @@
 # TASC-ADR-005: Do Not Extend GA4GH DOIs to Other Research Resources
 
-**Date:** 2026-07-07 | **Status:** Approved
+**Date:** 2026-07-07 | **Status:** Accepted
 
 **Description:** GA4GH DOIs are limited to documentary outputs and are not extended to datasets, tools or other research resources.  
 **Deciders:** TASC, GA4GH Technical Team, Chief Product Officer  
@@ -72,4 +72,4 @@ GA4GH will not use, or extend, its DOI mechanism to serve as the persistent iden
 
 ## References
 
-- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/Citing%20GA4GH%20Documentation.md)
+- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md)

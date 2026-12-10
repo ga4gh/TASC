@@ -9,7 +9,7 @@
 **Raised by**: Mamana Mbiyavanga (TASC)  
 **Authors**: Mamana Mbiyavanga, Andy Yates, Sasha Siegel, Jinny Park  
 **Date**: 2026-02-01  
-**Status**: Draft  
+**Status**: Approved  
 **Keywords**: governance, document-standards, templates, numbering, placement, communication  
 **Work Streams Impacted**: All work streams  
 
@@ -43,7 +43,7 @@ TASC outputs fall into two categories with distinct characteristics:
 ### Recommendations and Governance Documents (Living)
 
 | Attribute | Description |
-|-----------|-------------|
+| ----------- | ------------- |
 | **Purpose** | Ongoing rules, procedures, standards, and guidance |
 | **Nature** | Living, prescriptive, comprehensive |
 | **Length** | Typically 10-50+ pages |
@@ -55,14 +55,14 @@ These documents define processes and standards that apply broadly and MAY evolve
 ### Architectural Decision Records (Immutable)
 
 | Attribute | Description |
-|-----------|-------------|
+| ----------- | ------------- |
 | **Purpose** | Single decision + rationale |
 | **Nature** | Immutable, explanatory, focused |
 | **Length** | 1-2 pages |
 | **Scope** | Single architectural choice |
 | **Key Question** | "Why did we decide this way?" |
 
-ADRs follow the Michael Nygard template and capture the context, alternatives considered, decision made, and consequences. Once approved, ADRs MUST NOT be edited. If a decision changes, a new ADR supersedes the original.
+ADRs follow the Michael Nygard template and capture the context, alternatives considered, decision made, and consequences. Once accepted, ADRs MUST NOT be edited. If a decision changes, a new ADR supersedes the original.
 
 ### When to Use Which
 
@@ -99,7 +99,7 @@ All ADRs MUST include the following metadata header and follow the Nygard templa
 ```markdown
 # TASC-ADR-XXX: [Short Decision Title]
 
-**Date:** YYYY-MM-DD | **Status:** [Proposed | Approved | Deprecated | Superseded]  
+**Date:** YYYY-MM-DD | **Status:** [Draft | Proposed | Accepted | Deprecated | Superseded]  
 **Description:** [One-sentence summary, max 300 characters]  
 **Deciders:** [List key decision-makers]  
 **Keywords:** [comma-separated keywords]  
@@ -114,7 +114,7 @@ All ADRs MUST include the following metadata header and follow the Nygard templa
 ### Metadata Field Definitions
 
 | Field | Description |
-|-------|-------------|
+| ------- | ------------- |
 | **Source** | Always "TASC" |
 | **Description** | One-sentence summary (max 300 characters) shown in the TASC index on the website |
 | **Raised by** | The person and work stream/role that originally raised the issue (recommendations only) |
@@ -123,14 +123,14 @@ All ADRs MUST include the following metadata header and follow the Nygard templa
 | **Keywords** | Searchable tags for discoverability (e.g., api, pagination, governance, maturity-model) |
 | **Work Streams Impacted** | GA4GH work streams affected by the document |
 | **Products Affected** | Specific GA4GH products impacted |
-| **Status** | Current state: Draft, Approved, Superseded/Deprecated |
+| **Status** | Current state: Draft, Approved (Accepted for ADRs), Superseded/Deprecated |
 
 Each metadata line MUST end with two trailing spaces for proper Markdown line breaks.
 
 ## Numbering Convention
 
 | Document Type | ID Format | Example |
-|---------------|-----------|---------|
+| --------------- | ----------- | --------- |
 | Recommendations | `GA4GH-REC-XX` | GA4GH-REC-01 |
 | Governance documents | `TASC-GOV-XX` | TASC-GOV-01 |
 | Architectural Decision Records | `TASC-ADR-XXX` | TASC-ADR-001 |
@@ -151,10 +151,11 @@ ga4gh/TASC/
 │   ├── template.md
 │   └── TASC-ADR-NNN Short Name.md (ADRs)
 ├── governance/
-│   └── TASC-GOV-XX_Title.md
+│   └── TASC-GOV-NN Short Name.md (governance documents)
 ├── recommendations/
+│   ├── README.md          (generated index table)
 │   ├── template.md
-│   └── [Recommendation Title].md
+│   └── GA4GH-REC-NN Short Name.md (recommendations)
 ├── drafts/                (work in progress)
 ├── registries/
 │   ├── service-info/
@@ -165,9 +166,9 @@ ga4gh/TASC/
 └── data/                  (supporting materials, not committed)
 ```
 
-- **`adr/`** -- Immutable decision records. ADR files are named `TASC-ADR-NNN Short Name.md` (zero-padded 3-digit number, then a short name of up to 60 characters, e.g. `TASC-ADR-001 Use Crossref for DOI.md`), so they are easy to browse. `adr/README.md` is generated from the index.
-- **`governance/`** -- TASC operating charters and leadership rules.
-- **`recommendations/`** -- Approved policy documents and guidance.
+- **`adr/`** -- Immutable decision records. ADR files are named `TASC-ADR-NNN Short Name.md` (zero-padded 3-digit number, then a short name, e.g. `TASC-ADR-001 Use Crossref for DOI.md`), so they are easy to browse. `adr/README.md` is generated from the index.
+- **`governance/`** -- TASC operating charters and leadership rules. Governance files are named `TASC-GOV-NN Short Name.md` (the identifier, then a short name, e.g. `TASC-GOV-01 TASC_Governance_and_Leadership_Approved_240825.md`), the same pattern as ADRs and recommendations. The short name is shown in the generated listings; the full title stays in the document's `Title` field. Governance documents are listed in `recommendations/README.md`, which is generated from the index.
+- **`recommendations/`** -- Approved policy documents and guidance. Recommendation files are named `GA4GH-REC-NN Short Name.md` (the identifier, then a short name, e.g. `GA4GH-REC-01 API Pagination Guide.md`), the same pattern as ADRs. The short name is shown in the generated listings; the full title stays in the document's `Title` field. `recommendations/README.md` is generated from the index.
 - **`drafts/`** -- Work-in-progress documents that graduate to their respective directories upon approval.
 - **`registries/`** -- Registries maintained by TASC: the GA4GH Service Info Type Registry (`service-info/`), `namespace-resolver/`, `group-acronyms/` and `persistent-url/`.
   Registries are operational artefacts, indexed in `registries/README.md`, and are not numbered. Each registry README carries a metadata header (`Description`, `Defined by`, and a `Data file` and/or `External location`); `Defined by` names the recommendation, ADR or governance document that defines the registry, or is left blank if there is none.
@@ -190,7 +191,7 @@ Documents follow the TASC charter's four-step decision-making process:
 When a new output is approved, the following communication steps SHOULD be followed:
 
 | Step | Action | Channel |
-|------|--------|---------|
+| ------ | -------- | --------- |
 | 1 | Merge PR | GitHub repository (source of truth) |
 | 2 | Update Airtable | Metadata registry |
 | 3 | Post announcement | TASC mailing list + Slack #tasc |
@@ -204,7 +205,7 @@ This ensures no approved output "goes dark" -- every output reaches the people w
 All approved outputs SHOULD appear as cards on the GA4GH website, linking back to the GitHub source document. The Airtable metadata registry SHOULD contain the following fields for each output:
 
 | Field | Description |
-|-------|-------------|
+| ------- | ------------- |
 | Title | Document name |
 | Description | Brief summary |
 | Alignment Scope | GA4GH alignment area |
@@ -216,7 +217,7 @@ All approved outputs SHOULD appear as cards on the GA4GH website, linking back t
 
 ## References
 
-- [TASC Governance and Leadership Charter (TASC-GOV-01)](TASC_Governance_and_Leadership_Approved_240825.md)
+- [TASC Governance and Leadership Charter (TASC-GOV-01)](TASC-GOV-01%20TASC_Governance_and_Leadership_Approved_240825.md)
 - [Michael Nygard's ADR template](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 - [TASC Placement Proposal Presentation](https://docs.google.com/presentation/d/1zc4VeoZVaU2fIr6dP9VSFhHxIceWzglt/edit) (February 2026)
 - [GA4GH TASC GitHub Project Board](https://github.com/orgs/ga4gh/projects/9/views/1)
@@ -224,7 +225,7 @@ All approved outputs SHOULD appear as cards on the GA4GH website, linking back t
 ## Contributors
 
 | Name | Organisation |
-|------|-------------|
+| ------ | ------------- |
 | Mamana Mbiyavanga | University of Cape Town / TASC Co-lead |
 | Andy Yates | EMBL-EBI / TASC Co-lead |
 | Sasha Siegel | GA4GH / CPO |

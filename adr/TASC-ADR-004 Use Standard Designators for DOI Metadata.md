@@ -1,6 +1,6 @@
 # TASC-ADR-004: Use Standard Designators for DOI Metadata Classification
 
-**Date:** 2026-03-23 | **Status:** Approved
+**Date:** 2026-03-23 | **Status:** Accepted
 
 **Description:** Every GA4GH DOI registration must carry a std_designator metadata value naming the originating group and document.  
 **Deciders:** TASC, Technical Team, Work Stream Leads
@@ -101,4 +101,4 @@ REWS_GDPRPRIMER
 
 ## References
 
-- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/Citing%20GA4GH%20Documentation.md)
+- **Full Recommendation:** [Citing GA4GH Documentation Recommendation](../recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md)

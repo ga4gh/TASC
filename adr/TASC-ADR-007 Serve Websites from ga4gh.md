@@ -1,12 +1,12 @@
 # TASC-ADR-007: GA4GH Product and Topic Websites Must Be Served from a ga4gh.org Subdomain
 
-**Date:** 2026-08-14 | **Status:** Approved  
+**Date:** 2026-08-14 | **Status:** Accepted  
 
 **Description:** GA4GH product and topic websites must be served from a ga4gh.org subdomain; standalone or third-party domains are not permitted.  
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** website, domain, branding, pdap, technical-product-requirements  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 
