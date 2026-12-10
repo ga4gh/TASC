@@ -6,7 +6,7 @@
 **Deciders:** TASC (agreed at TASC workshop, July 2026)  
 **Keywords:** interoperability, pdap, risk-tiering, governance  
 **Work Streams Impacted:** All work streams  
-**Products Affected:** API, data model/ontology, file format, protocol, technical implementation guide
+**Products Affected:** API, Data model / ontology, Protocols, File format
 
 ---
 

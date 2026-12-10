@@ -53,6 +53,7 @@ def link(doc: dict[str, str], from_dir: str, label: str) -> str:
 
 
 def adr_label(doc: dict[str, str]) -> str:
+    """ID plus short name (the file name's short name, falling back to the title)."""
     return f"{doc['id']} {doc.get('short_name') or doc['name']}"
 
 
@@ -85,7 +86,7 @@ def render_adr_readme(adrs: list[dict[str, str]]) -> str:
 def render_recommendation_readme(documents: list[dict[str, str]]) -> str:
     rows = [
         [
-            link(d, "recommendations", d["name"]),
+            link(d, "recommendations", adr_label(d)),
             d["id"],
             d["type"].capitalize(),
             d["date"],
@@ -190,14 +191,24 @@ def render_recent_section(adrs: list[dict[str, str]], recs: list[dict[str, str]]
             if d["type"] == "recommendation" and d["status"] == RecommendationStatus.APPROVED.value
         ]
     )
+    recent_governance = latest(
+        [
+            d
+            for d in recs
+            if d["type"] == "governance" and d["status"] == RecommendationStatus.APPROVED.value
+        ]
+    )
     return (
         f"{RECENT_START}\n"
         "## Recently Approved\n\n"
         "### Architectural Decision Records\n\n"
         f"{bullets(recent_adrs, adr_label)}\n\n"
         "See [all ADRs](adr/README.md) for the full list and statuses.\n\n"
-        f"### Recommendations\n\n{bullets(recent_recs, lambda d: d['name'])}\n\n"
-        "See [all recommendations](recommendations/README.md) for the full list and statuses.\n"
+        f"### Recommendations\n\n{bullets(recent_recs, adr_label)}\n\n"
+        "See [all recommendations](recommendations/README.md) for the full list and statuses.\n\n"
+        f"### Governance\n\n{bullets(recent_governance, adr_label)}\n\n"
+        "Governance documents are listed with the recommendations in "
+        "[recommendations/README.md](recommendations/README.md).\n"
         f"{RECENT_END}\n"
     )
 
