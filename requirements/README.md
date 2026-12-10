@@ -47,4 +47,4 @@
 
 | Requirement name | Requirement details | When it applies in PDAP | Status | Documentation | Date of approval |
 | --- | --- | --- | --- | --- | --- |
-| Named product owner | At least one named product owner per product, set on approval, on a term-limited basis. | On product approval, ongoing | Approved | [GA4GH-REC-03](../recommendations/GA4GH-REC-03%20Product%20Leads.md) | 2025-07-18 |
+| Named Product Lead | At least one named Product Lead per product, set on approval, on a term-limited basis. | On product approval, ongoing | Approved | [GA4GH-REC-03](../recommendations/GA4GH-REC-03%20Product%20Leads.md) | 2025-07-18 |

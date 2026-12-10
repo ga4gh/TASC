@@ -146,9 +146,9 @@
       "status": "Recommended"
     },
     {
-      "name": "Named product owner",
+      "name": "Named Product Lead",
       "category": "ownership",
-      "details": "At least one named product owner per product, set on approval, on a term-limited basis.",
+      "details": "At least one named Product Lead per product, set on approval, on a term-limited basis.",
       "applies": "On product approval, ongoing",
       "documents": [
         "GA4GH-REC-03"

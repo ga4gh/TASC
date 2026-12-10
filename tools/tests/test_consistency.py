@@ -144,3 +144,14 @@ def test_rec_03_uses_pdap_product_lead_terminology():
         if re.search(r"product owner|\bPO\b", line, re.I) and "previously" not in line.lower()
     ]
     assert not leftovers, leftovers
+
+
+def test_requirements_citing_rec_03_use_pdap_product_lead_terminology():
+    """Requirements drawn from GA4GH-REC-03 must name the role as REC-03 does: 'Product Lead'."""
+    requirements = json.loads((REPO_ROOT / "requirements" / "requirements.json").read_text())
+    citing = [r for r in requirements["requirements"] if "GA4GH-REC-03" in r.get("documents", [])]
+    assert citing, "expected at least one requirement citing GA4GH-REC-03"
+    for r in citing:
+        text = r["name"] + " " + r["details"]
+        assert not re.search(r"product owner", text, re.I), r["name"]
+        assert re.search(r"product lead", text, re.I), r["name"]
