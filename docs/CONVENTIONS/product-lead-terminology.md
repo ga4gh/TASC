@@ -12,6 +12,12 @@ TASC documents use the same term.
   and then, briefly on `main`, `recommendations/GA4GH-REC-03 Product Owners.md`. Links to either old path need updating.
 - The role's responsibilities, reporting lines and term limits were **not** changed. Only the name was.
 
+## Also renamed
+
+- The namespace prefix guidance in `registries/namespace-resolver/README.md` and the matching
+  "GA4GH namespace prefix" requirement in `requirements/requirements.json` now say prefix requests
+  need the **Product Leads'** approval. This is the PDAP role, so it follows REC-03.
+
 ## Not renamed
 
 The root `README.md` (Step 2 of the issue process) and `governance/TASC-GOV-01 TASC_Governance_and_Leadership_Approved_240825.md`
@@ -22,6 +28,10 @@ role, not the PDAP role, so it keeps its name. Revisit this if TASC wants one te
 
 `tools/tests/test_consistency.py::test_rec_03_uses_pdap_product_lead_terminology` fails if "Product Owner"
 or "PO" reappears in REC-03 (apart from the "previously" note) or in its index entry.
+`test_requirements_citing_rec_03_use_pdap_product_lead_terminology`,
+`test_no_requirement_uses_the_old_product_owner_term` and
+`test_registry_readmes_use_pdap_product_lead_terminology` in the same file fail if "product owner"
+appears in `requirements/requirements.json` or a registry README.
 
 ## Generated files
 

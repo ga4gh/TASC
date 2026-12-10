@@ -155,3 +155,24 @@ def test_requirements_citing_rec_03_use_pdap_product_lead_terminology():
         text = r["name"] + " " + r["details"]
         assert not re.search(r"product owner", text, re.I), r["name"]
         assert re.search(r"product lead", text, re.I), r["name"]
+
+
+def test_no_requirement_uses_the_old_product_owner_term():
+    """Every product requirement uses the PDAP v3.0 term 'Product Lead', not 'product owner'."""
+    requirements = json.loads((REPO_ROOT / "requirements" / "requirements.json").read_text())
+    offenders = [
+        r["name"]
+        for r in requirements["requirements"]
+        if re.search(r"product owner", r["name"] + " " + r["details"], re.I)
+    ]
+    assert not offenders, offenders
+
+
+@pytest.mark.parametrize(
+    "readme", sorted((REPO_ROOT / "registries").glob("*/README.md")), ids=lambda p: p.parent.name
+)
+def test_registry_readmes_use_pdap_product_lead_terminology(readme):
+    """Registry guidance names the PDAP role 'Product Lead', not 'product owner'."""
+    lines = readme.read_text().splitlines()
+    leftovers = [line for line in lines if re.search(r"product owner", line, re.I)]
+    assert not leftovers, leftovers
