@@ -1,10 +1,10 @@
-![](https://www.ga4gh.org/wp-content/themes/ga4gh-theme/gfx/GA-logo-horizontal-tag-RGB.svg)
+# GA4GH Technical Alignment Sub Committee (TASC)
 
-# GA4GH Technical Alignment Sub Committee (TASC) [![](https://img.shields.io/badge/license-Apache%202-blue.svg)](https://raw.githubusercontent.com/ga4gh-discovery/ga4gh-service-registry/develop/LICENSE)
+![GA4GH logo](docs/assets/ga4gh-logo-full-color.svg)
 
 The Technical Alignment Sub-Committee (TASC) of the GA4GH Product Steering Committee (PSC) aids the harmonisation of GA4GH's technical products to ensure they can be used together effectively. TASC provides outputs and decisions to create internal consistency and technical alignment across GA4GH Work Streams and deliverables.
 
-While TASC functions as a central decision-making body, all of its decisions are informed by relevant stakeholders. The TASC outputs, including all decisions, are regularly and openly communicated back to the GA4GH community. Where appropriate, TASC will action product development related to technical alignment within its structure when a need is identified and would benefit the GA4GH community, the nature of the work does not naturally fit within one of the workstreams, the work requires significant cross-workstream development, and where sufficient interest and resources exist to develop the solution.
+While TASC functions as a central decision-making body, all of its decisions are informed by relevant stakeholders. The TASC outputs, including all decisions, are regularly and openly communicated back to the GA4GH community. Where appropriate, TASC will action product development related to technical alignment within its structure when a need is identified and would benefit the GA4GH community, the nature of the work does not naturally fit within one of the work streams, the work requires significant cross-work stream development, and where sufficient interest and resources exist to develop the solution.
 
 TASC organizes and monitors its technical alignment activities through a [GitHub Project board](https://github.com/orgs/ga4gh/projects/9/views/1), where you can find and track the progress of current issues and initiatives.
 
@@ -12,40 +12,91 @@ TASC organizes and monitors its technical alignment activities through a [GitHub
 
 This repository is organized into the following directories:
 
-```
+```text
 /
 ├── README.md (overview & quick reference)
 ├── /adr/ (Architectural Decision Records)
-├── /governance/ (TASC operating charter)
+├── /governance/ (TASC charters)
 ├── /recommendations/ (TASC outputs)
 ├── /drafts/ (work in progress)
-└── /service-info/ (service type registry)
+│   ├── /adr/
+│   ├── /governance/
+│   └── /recommendations/
+├── /registries/ (service types, namespaces, group acronyms, persistent URLs)
+└── /requirements/ (technical product requirements)
 ```
 
 ### Directory Descriptions
 
 - **`/adr/`** - Architectural Decision Records documenting key technical decisions made by TASC. Each ADR captures what was decided, why, and the consequences. ADRs are immutable historical records. See [adr/template.md](adr/template.md) for the standard format.
 
-- **`/governance/`** - TASC's governance charter defining how TASC operates, including membership, meeting format, and decision-making processes.
+- **`/governance/`** - TASC's governance documents defining how TASC operates, including membership, meeting format, decision-making processes and document standards. See [recommendations/README.md](recommendations/README.md) for the full list.
 
 - **`/recommendations/`** - Approved TASC recommendations and policy documents that provide guidance to GA4GH work streams. These include API standards, process guidelines, and technical specifications.
 
-- **`/drafts/`** - Work-in-progress documents under development. Documents move from drafts to recommendations upon approval.
+- **`/drafts/`** - Work-in-progress documents under development, organised into subdirectories that mirror their destination (`/drafts/recommendations/`, `/drafts/adr/`). A document moves up to the matching top-level directory on approval.
 
-- **`/service-info/`** - The GA4GH Service Info Type Registry, which maintains standardized service type identifiers for GA4GH API servers enabling service discovery.
+- **`/registries/`** - Registries maintained by TASC, indexed in [registries/README.md](registries/README.md):
+  - **`service-info/`** - The GA4GH Service Info Type Registry, which maintains standardized service type identifiers for GA4GH API servers enabling service discovery.
+  - **`namespace-resolver/`** - Identifier prefixes for the namespace resolver.
+  - **`group-acronyms/`** - Originating group acronyms used in DOI `std_designator` values.
+  - **`persistent-url/`** - Persistent URL guidance.
+
+- **`/requirements/`** - The GA4GH Technical Product Requirements, listed in [requirements/README.md](requirements/README.md). The table is generated from [requirements/requirements.json](requirements/requirements.json) and the ADRs, recommendations and registries it cites, so status and dates always come from those documents.
+
+<!-- tasc-recent:start (generated by tools/tasc_index/readmes.py) -->
+## Recently Approved
+
+### Architectural Decision Records
+
+- [TASC-ADR-012 TASC Role in PDAP Governance](adr/TASC-ADR-012%20TASC%20Role%20in%20PDAP%20Governance.md) (2026-08-14)
+- [TASC-ADR-011 Adopt the Interoperability Framework](adr/TASC-ADR-011%20Adopt%20the%20Interoperability%20Framework.md) (2026-08-14)
+- [TASC-ADR-010 Adopt Technical Product Requirements](adr/TASC-ADR-010%20Adopt%20Technical%20Product%20Requirements.md) (2026-08-14)
+
+See [all ADRs](adr/README.md) for the full list and statuses.
+
+### Recommendations
+
+- [GA4GH-REC-06 Role of TASC in PDAP](drafts/recommendations/GA4GH-REC-06%20Role%20of%20TASC%20in%20PDAP.md) (2026-11-24)
+- [GA4GH-REC-05 Citing GA4GH Documentation](recommendations/GA4GH-REC-05%20Citing%20GA4GH%20Documentation.md) (2026-07-07)
+- [GA4GH-REC-04 Technical Specification Development](recommendations/GA4GH-REC-04%20Technical%20Specification%20Development.md) (2025-07-18)
+
+See [all recommendations](recommendations/README.md) for the full list and statuses.
+
+### Governance
+
+- [TASC-GOV-02 TASC_Document_Standards](governance/TASC-GOV-02%20TASC_Document_Standards.md) (2026-02-01)
+- [TASC-GOV-01 TASC_Governance_and_Leadership_Approved_240825](governance/TASC-GOV-01%20TASC_Governance_and_Leadership_Approved_240825.md) (2024-08-25)
+
+Governance documents are listed with the recommendations in [recommendations/README.md](recommendations/README.md).
+<!-- tasc-recent:end -->
+
+<!-- tasc-registries:start (generated by tools/tasc_index/readmes.py) -->
+## Registries
+
+- [GA4GH Group Acronyms](registries/group-acronyms/README.md): Acronyms for GA4GH groups, used in the std_designator metadata of DOI registrations.
+- [GA4GH Namespaced Identifier Registration](registries/namespace-resolver/README.md): Type prefixes and resolution patterns for identifiers in the ga4gh namespace, such as ga4gh:SQ.
+- [GA4GH Persistent URL Redirects](registries/persistent-url/README.md): Rules for GA4GH persistent URLs on w3id.org. TASC reviews the pattern; the redirect rules live in the ga4gh/w3id.org repository.
+- [GA4GH Service Info Types](registries/service-info/README.md): Service type identifiers (group and artifact) that GA4GH API servers declare in their service-info response.
+
+See the [registries index](registries/README.md) for where each registry's entries live and which document defines it.
+<!-- tasc-registries:end -->
 
 ## Table of Contents
 
 - [Repository Structure](#repository-structure)
+- [Recently Approved](#recently-approved)
+- [Registries](#registries)
 - [TASC Structure](#tasc-structure)
 - [TASC Members](#tasc-members)
 - [Group Meeting Format](#group-meeting-format)
 - [Decision-Making Process](#decision-making-process)
-- [Issue labels](#issue-labels)   
+- [Checking your changes](#checking-your-changes)
+- [Issue labels](#issue-labels)
 
 ## TASC Structure
 
-TASC is responsible for the development and oversight of solutions (including directives and products) to technical alignment issues across GA4GH workstreams. The TASC member network consists of participants to relay technical alignment issues and insights based on product knowledge and expertise, as well as voting members who will make and uphold decisions regarding solutions in the best interest of GA4GH products collectively.
+TASC is responsible for the development and oversight of solutions (including directives and products) to technical alignment issues across GA4GH work streams. The TASC member network consists of participants to relay technical alignment issues and insights based on product knowledge and expertise, as well as voting members who will make and uphold decisions regarding solutions in the best interest of GA4GH products collectively.
 
 ## TASC members
 
@@ -65,29 +116,33 @@ The CPO ensures that the team creates GA4GH-wide technical alignment and that th
 #### Work Stream Representatives
 
 | Member | Work Stream |
-|--------|-------------|
-| **Michael Baudis** | Discovery |
-| **Venkat Malladi & Brian O’Connor** | Cloud |
-| **John Marshall** | Large Scale Genomics |
+| -------- | ------------- |
+| **Nara Sobreira, David Bujold & Miro Cupak** | Discovery |
+| **Venkat Malladi & Brian O’Connor** | Federated Analysis |
 | **Jaime Guidry Auvil & Jonathan Lawson** | DURI |
-| **Alex Wagner & Melissa Cline** | GKS |
+| **Alex Wagner, Melissa Cline & Larry Babb** | GKS |
 | **Benjamin Berk & Monica Munoz-Torres** | Clin/Pheno |
 | **Tom Conner & Jaime Delgado** | Data Security |
+| **Marc Fiume & Susheel Varma** | AI |
 
 Two volunteer representatives from each technical Work Stream and Data Security–preferably the Work Stream Co-leads–provide knowledge and insight for their respective GA4GH products and communicate as liaisons.
 
 ### Non-Voting Members (Advisory/Contributors)
 
+- Bob Freimuth, Mayo Clinic
+- Michael Baudis, University of Zurich
+
 #### GA4GH Staff
 TASC also enlists support from the GA4GH Staff Technical Team to encourage technical alignment across the Work Streams.
 
 | Member | Role |
-|--------|------|
-| **Reggan Thomas** (reggan.thomas@ga4gh.org) | Technical Team Support |
+| -------- | ------ |
+| **Jinny Park** (jinny.park@ga4gh.org) | Technical Team Support |
+| **Reggan Thomas** | Technical Team |
 | **Jimmy Payyappilly** | Technical Team |
 | **Chen Chen** | Technical Team |
 | **Dashrath Chauhan** | Technical Team |
-| **Deeptha Srirangam** | Technical Team |
+| **Jeremy Adams** | Technical Team |
 | **Angela Page** | Communications Team |
 | **Jon Turner** | Web Development Team |
 
@@ -99,12 +154,10 @@ TASC also enlists support from the GA4GH Staff Technical Team to encourage techn
 ### Past contributors
 
 | Member | Work Stream / Role |
-|--------|------------------------|
-| Marc Fiume | Discovery |
+| -------- | ------------------------ |
 | Ian Fore | Discovery, FASP |
 | David Bernick | Data Security |
 | Craig Voisin | DURI |
-| Jeremy Adams | TASC Lead, Technical Team|
 | Melissa Konopko | TASC Lead, Technical Team |
 | Rishi Nag | TASC Lead, Technical Team |
 | Susan Fairley | Chief Standards Officer |
@@ -113,10 +166,11 @@ TASC also enlists support from the GA4GH Staff Technical Team to encourage techn
 | Neerjah Skantharajah | Technical Team |
 | Yasmeen Kurdi | Technical Team |
 | Alex Tsai | Technical Team |
+| John Marshall | Large Scale Genomics |
 
 ## Group Meeting Format
 
-TASC meets monthly in either *open* or *closed* sessions to review unresolved issues, discuss unmet needs, review TASC work, and review GA4GH technical standards submitted to PSC for approval. Topics requiring sensitive discussion or voting are conducted in closed sessions.
+TASC meets monthly in either _open_ or _closed_ sessions to review unresolved issues, discuss unmet needs, review TASC work, and review GA4GH technical standards submitted to PSC for approval. Topics requiring sensitive discussion or voting are conducted in closed sessions.
 
 For asynchronous discussion, members use:
 - **Mailing List**: [tasc@ga4gh.org](mailto:tasc@ga4gh.org)
@@ -140,11 +194,11 @@ For asynchronous discussion, members use:
 
 4. **TASC Product Development Criteria**: TASC will action product development when:
    - A need is identified and would benefit the GA4GH community
-   - The nature of the work does not naturally fit within one of the workstreams
-   - The work requires significant cross-workstream development
+   - The nature of the work does not naturally fit within one of the work streams
+   - The work requires significant cross-work stream development
    - Sufficient interest and resources exist to develop the solution
 
-5. **Cross-Workstream Development**: IN SCOPE issues that would generate outputs requiring sufficient levels of cross-work stream development, that can't realistically be developed in the conventional work streams, may be developed at the discretion of TASC and/or PSC
+5. **Cross-Work stream Development**: IN SCOPE issues that would generate outputs requiring sufficient levels of cross-work stream development, that can't realistically be developed in the conventional work streams, may be developed at the discretion of TASC and/or PSC
 
 6. **Output Types and Approval Process**:
    - Internal-use outputs (enterprise tools, infrastructure) WILL NOT be subject to product development and approval process
@@ -190,6 +244,20 @@ For asynchronous discussion, members use:
 2. TASC members maintain awareness within their work streams
 3. Content-specific indices and repositories created as needed
 
+## Checking your changes
+
+Before opening a pull request, lint the markdown (needs [Node.js](https://nodejs.org/)):
+
+```bash
+npx markdownlint-cli2
+```
+
+Rules are in [.markdownlint.yml](.markdownlint.yml). The same check runs on pull requests.
+
+The ADR and recommendation indexes (`index/`), the `adr/` and `recommendations/` READMEs and the
+"Recently Approved" section above are generated when changes reach `main`; do not edit them by hand.
+To preview them locally, see [tools/README.md](tools/README.md).
+
 ## Issue labels
 ### By Status (Open)
 - **CRITICAL**: Decision needs to be made soon
@@ -203,4 +271,3 @@ For asynchronous discussion, members use:
 - **Documentation**: Improvements or additions to documentation
 - **Product Approval Process**: Going through GA4GH approval's process
 - **Update to existing TASC managed process**: Improvements or additions to TASC managed process
-
