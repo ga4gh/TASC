@@ -27,17 +27,13 @@ This recommendation establishes the role and principles of Product Leads for GA4
   - [Reporting and collaboration structure](#reporting-and-collaboration-structure)
   - [Term-limited roles](#term-limited-roles)
   - [Oversight and accountability](#oversight-and-accountability)
-- [Use Cases](#use-cases)
-  - [Use case - assigning a Product Lead at product approval](#use-case---assigning-a-product-lead-at-product-approval)
-  - [Use case - a Work Stream Lead also acting as Product Lead](#use-case---a-work-stream-lead-also-acting-as-product-lead)
-  - [Use case - escalation to the CPO](#use-case---escalation-to-the-cpo)
-- [Considerations](#considerations)
+- [Conclusion](#conclusion)
 - [References](#references)
 - [Contributors](#contributors)
 
 ## Recommendation
 
-Each GA4GH standard or policy MUST have at least one dedicated Product Lead (PL) responsible for guiding its development, ensuring strategic alignment, and preventing scope creep. The PL(s) SHOULD be assigned upon product approval. A Work Stream Lead MAY also serve as the PL for a given product. Product Leads MUST report to their Work Stream Leads, who remain accountable to GA4GH for the product's alignment with organisational strategy. Product Lead appointments SHOULD be term-limited (e.g., 24 months), with an option to renew; whether a product has one or two Product Leads is at the discretion of the relevant Work Stream co-leads. Oversight of Product Leads rests with the Work Stream Leads; the GA4GH Chief Product Officer (CPO) MAY intervene where organisational-level support is needed to resolve a challenge. This recommendation does not directly affect any existing GA4GH product specification.
+Each GA4GH standard or policy SHOULD have at least one dedicated Product Lead (PL) responsible for guiding its development, ensuring strategic alignment, and preventing scope creep. The PL(s) SHOULD be assigned upon product approval. A Work Stream Lead MAY also serve as the PL for a given product. Product Leads will report to the Work stream Leads and collaborate with them to prioritize and sequence product development and revisions. The Work stream Leads will remain accountable to GA4GH. Product Lead appointments SHOULD be term-limited (e.g., 24 months), with an option to renew; whether a product has one or two Product Leads is at the discretion of the relevant Work Stream co-leads. Oversight of Product Leads rests with the Work Stream Leads; the GA4GH Chief Product Officer (CPO) can intervene where organisational-level support is needed to resolve a challenge. This recommendation does not directly affect any existing GA4GH product specification.
 
 ## Background
 
@@ -51,55 +47,29 @@ Software Product Management is a critical discipline that ensures software produ
 4. **Dedicated Leadership and Focus:** A Product Lead ensures the product does not become an "albatross"—a cumbersome, unfocused tool resulting from fragmented decision-making or saying "yes" to every request. By having a thoughtful point of contact, the product remains strategically aligned and avoids the pitfalls of haphazard multiparty design or overly flat authority structures.
 5. **Cross-Functional Collaboration:** The PL works closely with a diverse Scrum team, which includes developers, designers, testers, and other stakeholders, to ensure the product is developed efficiently and meets user needs. The PL's role as a liaison helps to align technical, business, and user perspectives.
 
-Standards organizations that develop and implement new policies and standards for science can benefit significantly from these principles. Similar to software products, each standard or policy is a "product" that requires thoughtful development, iteration, and strategic direction.
+Standards organizations that develop and implement new policies and standards for science can benefit significantly from the principles of software product management. Similar to software products, each standard or policy is a "product" that requires thoughtful development, iteration, and strategic direction.
 
 ## Detailed Guidance
 
 ### Product Lead assignment
 
-Each standard or policy SHOULD have at least one dedicated Product Lead responsible for guiding its development, ensuring strategic alignment, and preventing scope creep. The Product Lead will work closely with Work Stream Leads to set the roadmap and direction for both the individual standards and the broader Work Stream. At times, Work Stream Leads may serve as Product Leads. The Product Lead(s) SHOULD be set upon product approval.
+Each standard or policy SHOULD have at least one dedicated Product Lead responsible for guiding its development, ensuring strategic alignment, and preventing scope creep. The Product Lead will work closely with Work Stream Leads to set the roadmap and direction for both the individual standards and the broader Work Stream. At times, Work Stream Leads MAY serve as Product Leads. The Product Lead(s) SHOULD be set upon product approval.
 
 ### Reporting and collaboration structure
 
-Product Leads will report to the Work Stream Leads and collaborate with them to prioritize and sequence product development and revisions. This provides a structured approach to developing standards and ensures that policies evolve in a way that is consistent with the organization's mission and goals. The Work Stream Leads remain accountable to GA4GH.
+Product Leads will report to the Work stream Leads and collaborate with them to prioritize and sequence product development and revisions. This will provide a structured approach to developing standards and ensure that policies evolve in a way that is consistent with the organization's mission and goals. The Work stream Leads will remain accountable to GA4GH.
 
 ### Term-limited roles
 
-To ensure fresh perspectives and prevent stagnation, Product Lead roles SHOULD be term-limited (e.g., 24 months), with an option to renew. Limited terms guarantee that the standards development process remains dynamic and responsive to changing scientific landscapes and community needs, while giving Product Leads ample time to deliver value in their role. Whether there is a single Product Lead or two Product Leads per product is up to the discretion and needs of individual Work Streams, and ultimately decided by Work Stream co-leads.
+To ensure fresh perspectives and prevent stagnation, Product Lead roles SHOULD be term-limited (e.g., 24 months), with an option to renew. Limited terms guarantee that the standards development process remains dynamic and responsive to changing scientific landscapes and community needs while giving Product Leads ample time to deliver value in their role. Whether there is a single Product Lead or two Product Leads per product is up to the discretion and needs of individual work streams, and ultimately decided by work stream co-leads.
 
 ### Oversight and accountability
 
-Product Lead roles will be served at the discretion of the Work Stream Leads, ensuring accountability and alignment with the organization's broader strategic objectives. Should there be challenges that require organisational leadership, the CPO can intervene to support needs as they arise.
+These roles will be served at the discretion of the work stream leads, ensuring accountability and alignment with the organization's broader strategic objectives. Should there be challenges that require organisational leadership, the CPO can intervene to support needs as they arise.
 
-## Use Cases
+## Conclusion
 
-### Use case - assigning a Product Lead at product approval
-
-**Scenario**: A new standard is approved by the PSC and needs ongoing strategic direction.
-
-**Solution**: The relevant Work Stream co-leads assign one (or, at their discretion, two) Product Leads for the standard at the point of approval, per the [Product Lead assignment](#product-lead-assignment) guidance. The Product Lead sets the initial roadmap and becomes the standard's point of contact.
-
-**Benefits**: The standard has dedicated leadership from the outset, avoiding fragmented, ad hoc decision-making during early development.
-
-### Use case - a Work Stream Lead also acting as Product Lead
-
-**Scenario**: A Work Stream is small, and no separate volunteer is available to take on the Product Lead role for one of its standards.
-
-**Solution**: Per the [Product Lead assignment](#product-lead-assignment) guidance, the Work Stream Lead may serve as the Product Lead directly, retaining the same reporting and accountability structure to GA4GH.
-
-**Benefits**: Ensures every standard has a named Product Lead even where Work Stream resourcing is limited.
-
-### Use case - escalation to the CPO
-
-**Scenario**: A Product Lead and their Work Stream Lead disagree on strategic direction in a way that affects alignment with GA4GH's broader objectives.
-
-**Solution**: Per [Oversight and accountability](#oversight-and-accountability), the issue is escalated to the CPO, who can intervene to support resolution.
-
-**Benefits**: Provides a clear, single escalation path for disputes that cannot be resolved within a Work Stream.
-
-## Considerations
-
-This recommendation does not directly affect any existing GA4GH product specification (see Products Affected, above); it is a governance/process recommendation concerning how standards and policies are led and managed, not a technical requirement on product content. Because the choice between one or two Product Leads per product, and whether a Work Stream Lead doubles as Product Lead, is left to the discretion of individual Work Stream co-leads, implementation details may vary across Work Streams — this recommendation intentionally does not prescribe a single organisational pattern beyond the reporting line to Work Stream Leads and ultimate accountability to GA4GH. Term limits (e.g., 24 months) are expressed as a SHOULD, not a MUST, to allow flexibility where continuity of a single Product Lead benefits a standard's development.
+By integrating the fundamentals of software product management into the development of scientific standards and policies, the organization can ensure that each standard is developed thoughtfully, strategically, and in alignment with the needs of the scientific community. This structured approach will help prevent the proliferation of unfocused or conflicting standards, ultimately leading to more coherent and impactful policy development.
 
 ## References
 
@@ -113,6 +83,6 @@ This recommendation does not directly affect any existing GA4GH product specific
 Organisation affiliations are not currently recorded for these contributors.
 
 | Name | Organisation |
-|------|-------------|
+| ------ | ------------- |
 | TASC Leadership | — |
 | GA4GH Product Steering Committee | — |
